@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [SauceDemo Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.lambdatest.saucedemo.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="1" name="Order Flow Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.lambdatest.saucedemo.tests.OrderFlowTest">
+        <methods>
+          <include name="testSuccessfulOrderFlow"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.lambdatest.saucedemo.tests.OrderFlowTest -->
+    </classes>
+  </test> <!-- Order Flow Tests(failed) -->
+</suite> <!-- Failed suite [SauceDemo Test Suite] -->

@@ -1,0 +1,170 @@
+pipeline {
+    agent any
+
+    /*
+     * =========================================================================
+     * SauceDemo Selenium Framework — Jenkins Pipeline
+     *
+     * Stages:
+     *   1. Checkout          – pull source code
+     *   2. Validate          – compile and verify dependencies
+     *   3. Test (Local/CI)   – headless Chrome on the agent
+     *   4. Test (LambdaTest) – remote cloud grid (runs in parallel)
+     *   5. Publish Reports   – archive HTML & JUnit results
+     *   6. Notify            – (optional) Slack/email on failure
+     * =========================================================================
+     */
+
+    parameters {
+        choice(
+            name: 'EXECUTION_ENV',
+            choices: ['ci', 'lambdatest', 'local'],
+            description: 'Where to run the tests'
+        )
+        string(
+            name: 'BROWSER',
+            defaultValue: 'chrome',
+            description: 'Browser for local/CI runs'
+        )
+        string(
+            name: 'LT_BUILD_SUFFIX',
+            defaultValue: '',
+            description: 'Optional suffix appended to the LambdaTest build name'
+        )
+    }
+
+    environment {
+        // LambdaTest credentials — stored as Jenkins Secret Text credentials
+        LT_USERNAME   = credentials('LT_USERNAME')
+        LT_ACCESS_KEY = credentials('LT_ACCESS_KEY')
+
+        // Maven opts
+        MAVEN_OPTS = '-Xmx1024m -XX:+UseG1GC'
+    }
+
+    options {
+        timeout(time: 45, unit: 'MINUTES')
+        buildDiscarder(logRotator(numToKeepStr: '20'))
+        disableConcurrentBuilds()
+        timestamps()
+    }
+
+    tools {
+        maven 'Maven-3.9'   // configured in Jenkins → Global Tool Configuration
+        jdk   'JDK-11'
+    }
+
+    stages {
+
+        // ─────────────────────────────────────────────────────────────────────
+        stage('Checkout') {
+            steps {
+                checkout scm
+                echo "Branch: ${env.BRANCH_NAME} | Build: ${env.BUILD_NUMBER}"
+            }
+        }
+
+        // ─────────────────────────────────────────────────────────────────────
+        stage('Validate & Compile') {
+            steps {
+                sh 'mvn clean compile test-compile -q'
+            }
+        }
+
+        // ─────────────────────────────────────────────────────────────────────
+        stage('Run Tests') {
+            parallel {
+
+                // ── Branch A: Local / CI (headless Chrome on Jenkins agent) ──
+                stage('Local / CI Tests') {
+                    when {
+                        expression { params.EXECUTION_ENV in ['ci', 'local'] }
+                    }
+                    steps {
+                        sh """
+                            mvn test \
+                                -P${params.EXECUTION_ENV} \
+                                -Dbrowser=${params.BROWSER} \
+                                -Dheadless=true \
+                                -Dexecution.env=${params.EXECUTION_ENV}
+                        """
+                    }
+                    post {
+                        always {
+                            junit testResults: '**/surefire-reports/TEST-*.xml',
+                                  allowEmptyResults: true
+                        }
+                    }
+                }
+
+                // ── Branch B: LambdaTest Cloud Grid ──────────────────────────
+                stage('LambdaTest Cloud Tests') {
+                    when {
+                        expression { params.EXECUTION_ENV == 'lambdatest' }
+                    }
+                    steps {
+                        sh """
+                            mvn test \
+                                -PlambdaTest \
+                                -Dexecution.env=lambdatest \
+                                -DLT_USERNAME=${LT_USERNAME} \
+                                -DLT_ACCESS_KEY=${LT_ACCESS_KEY} \
+                                -Dlt.build.name="SauceDemo-Jenkins-${env.BUILD_NUMBER}${params.LT_BUILD_SUFFIX}"
+                        """
+                    }
+                    post {
+                        always {
+                            junit testResults: '**/surefire-reports/TEST-*.xml',
+                                  allowEmptyResults: true
+                        }
+                    }
+                }
+            }
+        }
+
+        // ─────────────────────────────────────────────────────────────────────
+        stage('Publish Reports') {
+            steps {
+                // Archive Extent HTML report
+                archiveArtifacts artifacts: 'reports/**/*.html',
+                                 allowEmptyArchive: true,
+                                 fingerprint: true
+
+                // Archive screenshots on failure
+                archiveArtifacts artifacts: 'reports/screenshots/*.png',
+                                 allowEmptyArchive: true
+
+                // Archive log files
+                archiveArtifacts artifacts: 'logs/*.log',
+                                 allowEmptyArchive: true
+
+                // Publish HTML report in Jenkins UI
+                publishHTML(target: [
+                    allowMissing         : true,
+                    alwaysLinkToLastBuild: true,
+                    keepAll              : true,
+                    reportDir            : 'reports',
+                    reportFiles          : '*.html',
+                    reportName           : 'Extent Test Report'
+                ])
+            }
+        }
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    post {
+        success {
+            echo "All tests PASSED — Build #${env.BUILD_NUMBER}"
+        }
+        failure {
+            echo "Tests FAILED — Build #${env.BUILD_NUMBER}"
+            // Uncomment to enable Slack notifications:
+            // slackSend channel: '#qa-alerts',
+            //            color: 'danger',
+            //            message: "FAILED: ${env.JOB_NAME} #${env.BUILD_NUMBER} — ${env.BUILD_URL}"
+        }
+        always {
+            cleanWs()
+        }
+    }
+}

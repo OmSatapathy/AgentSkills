@@ -1,0 +1,396 @@
+2026-04-04 00:00:52.707 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:00:53.036 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_000052.html
+2026-04-04 00:00:53.094 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:00:53.094 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:00:53.097 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:00:53.097 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:00:53.098 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:00:53.098 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:00:56.193 [TestNG-test-Order Flow Tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:00:56.198 [TestNG-test-Order Flow Tests-2] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:00:56.457 [TestNG-test-Order Flow Tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:00:56.459 [TestNG-test-Order Flow Tests-2] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:00:58.847 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:00:58.847 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:00:58.856 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:00:58.856 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:00:58.873 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:00:58.873 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:00:58.951 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:00:58.951 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:00:59.777 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:00:59.777 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:00:59.779 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:00:59.779 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:01:00.757 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:01:00.789 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:01:00.945 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:01:00.953 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:01:00.970 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:01:00.978 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:01:00.978 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:01:00.978 [TestNG-test-Order Flow Tests-2] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:01:01.047 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:01:01.048 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:01:01.191 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:01:32.017 [TestNG-test-Order Flow Tests-1] WARN  com.lambdatest.saucedemo.listeners.RetryAnalyzer - Retrying test 'testSuccessfulOrderFlow' (1/2)
+2026-04-04 00:01:32.017 [TestNG-test-Order Flow Tests-1] WARN  com.lambdatest.saucedemo.listeners.TestListener - <<< SKIPPED: testSuccessfulOrderFlow
+2026-04-04 00:01:32.023 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:01:32.027 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:01:32.300 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:01:32.302 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:01:32.302 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:01:32.327 [TestNG-test-Order Flow Tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:01:32.354 [TestNG-test-Order Flow Tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:01:33.137 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:01:33.137 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:01:33.137 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:01:33.144 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:01:33.840 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:01:33.847 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:01:34.754 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:01:34.754 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:01:34.852 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:01:35.159 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Item added to cart: Sauce Labs Backpack
+2026-04-04 00:01:35.162 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to Shopping Cart
+2026-04-04 00:01:35.162 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Navigating to cart
+2026-04-04 00:01:50.437 [TestNG-test-Order Flow Tests-1] WARN  com.lambdatest.saucedemo.listeners.RetryAnalyzer - Retrying test 'testSuccessfulOrderFlow' (2/2)
+2026-04-04 00:01:50.437 [TestNG-test-Order Flow Tests-1] WARN  com.lambdatest.saucedemo.listeners.TestListener - <<< SKIPPED: testSuccessfulOrderFlow
+2026-04-04 00:01:50.440 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:01:50.440 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:01:50.699 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:01:50.699 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:01:50.699 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:01:50.722 [TestNG-test-Order Flow Tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:01:50.739 [TestNG-test-Order Flow Tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:01:51.522 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:01:51.522 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:01:51.522 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:01:51.525 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:01:52.197 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:01:52.197 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:01:53.057 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:01:53.059 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:01:53.111 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:01:53.311 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Item added to cart: Sauce Labs Backpack
+2026-04-04 00:01:53.311 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to Shopping Cart
+2026-04-04 00:01:53.313 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Navigating to cart
+2026-04-04 00:02:08.529 [TestNG-test-Order Flow Tests-1] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — Expected condition failed: waiting for url to contain "cart.html". Current url: "https://www.saucedemo.com/inventory.html" (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\OMSATA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56226}, goog:processID: 11484, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56226/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ef51c696907647f670a5e2b729a411
+2026-04-04 00:02:08.644 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_000208_641.png
+2026-04-04 00:02:08.652 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:02:08.652 [TestNG-test-Order Flow Tests-1] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:02:09.287 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:02:10.177 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
+2026-04-04 00:03:48.709 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:03:48.983 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_000348.html
+2026-04-04 00:03:49.023 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:03:49.032 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:03:49.032 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:03:50.383 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:03:50.472 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:03:52.409 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:03:52.417 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:03:52.460 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:03:52.590 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:03:53.656 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:03:53.656 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:03:55.090 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:03:55.090 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:03:55.222 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:04:26.099 [main] WARN  com.lambdatest.saucedemo.listeners.RetryAnalyzer - Retrying test 'testSuccessfulOrderFlow' (1/1)
+2026-04-04 00:04:26.099 [main] WARN  com.lambdatest.saucedemo.listeners.TestListener - <<< SKIPPED: testSuccessfulOrderFlow
+2026-04-04 00:04:26.113 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:04:26.113 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:04:26.300 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:04:26.300 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:04:26.300 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:04:26.314 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:04:26.324 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:04:27.048 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:04:27.048 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:04:27.048 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:04:27.048 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:04:28.407 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:04:28.409 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:04:29.439 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:04:29.439 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:04:29.560 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:05:00.418 [main] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — [Cart badge should show 1 after adding an item] 
+expected: 1
+ but was: 0
+2026-04-04 00:05:00.552 [main] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_000500_546.png
+2026-04-04 00:05:00.563 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:05:00.563 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:05:00.811 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:05:00.811 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:05:00.811 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:05:00.837 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:05:00.855 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:05:01.814 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:05:01.814 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:05:01.814 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:05:01.814 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:05:02.756 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:05:02.756 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:05:03.825 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:05:03.854 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:05:04.047 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:05:04.063 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:05:04.096 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:05:04.097 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:05:04.107 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:05:04.107 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:05:04.397 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:05:05.115 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
+2026-04-04 00:05:58.199 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:05:58.412 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_000558.html
+2026-04-04 00:05:58.463 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:05:58.463 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:05:58.463 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:05:59.130 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:05:59.177 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:06:00.463 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:06:00.463 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:06:00.463 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:06:00.501 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:06:01.235 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:06:01.235 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:06:02.011 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:06:02.011 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:06:02.060 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:06:02.211 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Item added to cart: Sauce Labs Backpack
+2026-04-04 00:06:02.211 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to Shopping Cart
+2026-04-04 00:06:02.211 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Navigating to cart
+2026-04-04 00:06:17.395 [main] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — Expected condition failed: waiting for url to contain "cart.html". Current url: "https://www.saucedemo.com/inventory.html" (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\OMSATA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58021}, goog:processID: 7116, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58021/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 531fc7209bca3d385cec892d44c188cc
+2026-04-04 00:06:17.483 [main] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_000617_483.png
+2026-04-04 00:06:17.491 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:06:17.491 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:06:17.679 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:06:17.679 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:06:17.679 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:06:17.694 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:06:17.696 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:06:18.460 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:06:18.460 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:06:18.460 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:06:18.460 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:06:19.164 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:06:19.164 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:06:19.934 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:06:19.941 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:06:20.082 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:06:20.082 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:06:20.095 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:06:20.095 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:06:20.095 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:06:20.095 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:06:20.233 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:06:20.569 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
+2026-04-04 00:07:22.430 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:07:22.684 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_000722.html
+2026-04-04 00:07:22.728 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:07:22.740 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:07:22.741 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:07:23.659 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:07:23.946 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:07:25.877 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:07:25.886 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:07:25.891 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:07:25.945 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:07:27.209 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:07:27.209 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:07:28.928 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:07:28.928 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:07:29.061 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:07:44.664 [main] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — Expected condition failed: waiting for visibility of element located by By.cssSelector: span.shopping_cart_badge (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\OMSATA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64718}, goog:processID: 19676, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64718/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4ab58276bb6dfb9a49bd3e0c20063c8e
+2026-04-04 00:07:44.855 [main] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_000744_840.png
+2026-04-04 00:07:44.881 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:07:44.881 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:07:45.196 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:07:45.196 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:07:45.196 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:07:45.215 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:07:45.225 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:07:46.092 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:07:46.092 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:07:46.098 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:07:46.098 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:07:46.890 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:07:46.898 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:07:47.831 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:07:47.848 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:07:47.981 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:07:47.990 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:07:48.005 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:07:48.009 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:07:48.009 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:07:48.009 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:07:48.455 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:07:49.335 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
+2026-04-04 00:09:03.196 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:09:03.398 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_000903.html
+2026-04-04 00:09:03.487 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:09:03.489 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:09:03.489 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:09:04.807 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:09:04.917 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:09:06.633 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:09:06.642 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:09:06.655 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:09:06.716 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:09:07.584 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:09:07.584 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:09:09.371 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:09:09.371 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:09:09.738 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding item to cart: Sauce Labs Backpack
+2026-04-04 00:09:25.309 [main] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — Expected condition failed: waiting for visibility of element located by By.cssSelector: span.shopping_cart_badge (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\OMSATA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51441}, goog:processID: 9568, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51441/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05ae672434060944991d48d0e51bcbd8
+2026-04-04 00:09:25.453 [main] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_000925_440.png
+2026-04-04 00:09:25.477 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:09:25.477 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:09:25.898 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:09:25.905 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:09:25.906 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:09:25.939 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:09:25.972 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:09:26.924 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:09:26.924 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:09:26.932 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:09:26.932 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:09:27.710 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:09:27.710 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:09:28.917 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:09:28.936 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:09:29.120 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:09:29.120 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:09:29.143 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:09:29.143 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:09:29.143 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:09:29.151 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:09:29.494 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:09:30.209 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
+2026-04-04 00:11:33.383 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:11:33.584 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_001133.html
+2026-04-04 00:11:33.627 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:11:33.633 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:11:33.633 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:11:34.268 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:11:34.405 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:11:35.681 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:11:35.686 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:11:35.686 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:11:35.731 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:11:36.659 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:11:36.659 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:11:37.734 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:11:37.734 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:11:38.019 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding 'Sauce Labs Backpack' to cart via JS click
+2026-04-04 00:11:38.093 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Cart badge confirmed visible after adding 'Sauce Labs Backpack'
+2026-04-04 00:11:38.139 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Item added to cart: Sauce Labs Backpack
+2026-04-04 00:11:38.147 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to Shopping Cart
+2026-04-04 00:11:38.147 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Navigating to cart
+2026-04-04 00:11:38.401 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Cart verified — item present: Sauce Labs Backpack at price: $29.99
+2026-04-04 00:11:38.404 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Proceed to Checkout (Step 1 — Customer Info)
+2026-04-04 00:11:38.404 [main] INFO  com.lambdatest.saucedemo.pages.CartPage - Proceeding to checkout
+2026-04-04 00:11:53.719 [main] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — Expected condition failed: waiting for url to contain "checkout-step-one.html". Current url: "https://www.saucedemo.com/cart.html" (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\OMSATA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60567}, goog:processID: 496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60567/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9c483aeb20d274d61d0baedb09e82602
+2026-04-04 00:11:53.835 [main] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_001153_835.png
+2026-04-04 00:11:53.859 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:11:53.859 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:11:54.355 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:11:54.355 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:11:54.355 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:11:54.398 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:11:54.416 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:11:55.386 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:11:55.394 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:11:55.394 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:11:55.394 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:11:56.077 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:11:56.084 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:11:56.901 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:11:56.917 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:11:57.098 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:11:57.098 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:11:57.121 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:11:57.123 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:11:57.125 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:11:57.125 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:11:57.398 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:11:58.176 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
+2026-04-04 00:13:54.212 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Starting: SauceDemo Test Suite ===
+2026-04-04 00:13:54.611 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports initialised: reports\SauceDemo_TestReport_20260404_001354.html
+2026-04-04 00:13:54.746 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testSuccessfulOrderFlow ======
+2026-04-04 00:13:54.759 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testSuccessfulOrderFlow
+2026-04-04 00:13:54.762 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:13:56.137 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:13:56.276 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:13:58.128 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:13:58.142 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testSuccessfulOrderFlow
+2026-04-04 00:13:58.163 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:13:58.183 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:13:59.685 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Login as valid user: standard_user
+2026-04-04 00:13:59.685 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Logging in as user: standard_user
+2026-04-04 00:14:01.328 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Verified: Inventory page loaded with 6 products
+2026-04-04 00:14:01.328 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Add first item to cart
+2026-04-04 00:14:01.694 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Adding 'Sauce Labs Backpack' to cart via JS click
+2026-04-04 00:14:01.813 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Cart badge confirmed visible after adding 'Sauce Labs Backpack'
+2026-04-04 00:14:01.900 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Item added to cart: Sauce Labs Backpack
+2026-04-04 00:14:01.900 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to Shopping Cart
+2026-04-04 00:14:01.900 [main] INFO  com.lambdatest.saucedemo.pages.InventoryPage - Navigating to cart
+2026-04-04 00:14:02.268 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Cart verified — item present: Sauce Labs Backpack at price: $29.99
+2026-04-04 00:14:02.268 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Proceed to Checkout (Step 1 — Customer Info)
+2026-04-04 00:14:02.268 [main] INFO  com.lambdatest.saucedemo.pages.CartPage - Proceeding to checkout
+2026-04-04 00:14:17.660 [main] ERROR com.lambdatest.saucedemo.listeners.TestListener - <<< FAILED: testSuccessfulOrderFlow — Expected condition failed: waiting for url to contain "checkout-step-one.html". Current url: "https://www.saucedemo.com/cart.html" (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\OMSATA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52301}, goog:processID: 21092, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52301/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f7974fa66f09dab100f5c04619d63710
+2026-04-04 00:14:17.759 [main] INFO  com.lambdatest.saucedemo.utils.ScreenshotUtil - Screenshot saved: D:\learnagentskills\saucedemo-selenium-framework\reports\screenshots\testSuccessfulOrderFlow_20260404_001417_752.png
+2026-04-04 00:14:17.773 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testSuccessfulOrderFlow — FAILED ======
+2026-04-04 00:14:17.773 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:14:18.106 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Setup: testOrderFlowWithLockedOutUser ======
+2026-04-04 00:14:18.106 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Initialising driver | env=local | test=testOrderFlowWithLockedOutUser
+2026-04-04 00:14:18.106 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Creating local driver | browser=chrome | headless=true
+2026-04-04 00:14:18.127 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-04-04 00:14:18.151 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\OM SATAPATHY\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-04-04 00:14:19.051 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Driver ready: ChromeDriver
+2026-04-04 00:14:19.051 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - >>> Starting test: testOrderFlowWithLockedOutUser
+2026-04-04 00:14:19.051 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Navigate to https://www.saucedemo.com
+2026-04-04 00:14:19.051 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Opening login page: https://www.saucedemo.com
+2026-04-04 00:14:20.160 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Attempt login as locked user: locked_out_user
+2026-04-04 00:14:20.160 [main] INFO  com.lambdatest.saucedemo.pages.LoginPage - Attempting login (expecting failure) as user: locked_out_user
+2026-04-04 00:14:20.996 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert user remains on the login page
+2026-04-04 00:14:21.020 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert error message is displayed
+2026-04-04 00:14:21.198 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Error message received: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:14:21.198 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Assert URL has not changed to inventory
+2026-04-04 00:14:21.215 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest -   STEP: Negative test complete — locked user correctly blocked with error: 'Epic sadface: Sorry, this user has been locked out.'
+2026-04-04 00:14:21.215 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - <<< PASSED: testOrderFlowWithLockedOutUser
+2026-04-04 00:14:21.215 [main] INFO  com.lambdatest.saucedemo.tests.OrderFlowTest - ====== Teardown: testOrderFlowWithLockedOutUser — PASSED ======
+2026-04-04 00:14:21.215 [main] INFO  com.lambdatest.saucedemo.config.DriverManager - Quitting driver
+2026-04-04 00:14:21.643 [main] INFO  com.lambdatest.saucedemo.listeners.TestListener - === Test Suite Finished: SauceDemo Test Suite ===
+2026-04-04 00:14:22.347 [main] INFO  com.lambdatest.saucedemo.utils.ExtentReportManager - ExtentReports flushed
